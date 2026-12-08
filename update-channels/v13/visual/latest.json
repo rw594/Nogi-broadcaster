@@ -1,24 +1,24 @@
 {
   "app": "洛奇播报小助手",
   "channel": "nogi-v13-visual",
-  "version": "2.1-visual.1",
-  "baseVersion": "2.1",
-  "visualRevision": 1,
-  "versionCode": 2010001,
-  "releaseName": "洛奇播报小助手 V2.1 自动防御救援Ultra Plus=w=",
-  "publishedAt": "2026-12-08",
-  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1/r1/V2.1-visual-r1.zip",
-  "sha256": "652e62be1159354acc2d22a9dbe36c2ae10e4dcd2faa5bcfa490b24c1ee3360c",
-  "size": 133154021,
+  "version": "2.0f-visual.6",
+  "baseVersion": "2.0f",
+  "visualRevision": 6,
+  "versionCode": 2000606,
+  "releaseName": "洛奇播报小助手 V2.0F Fix5",
+  "publishedAt": "2026-11-16",
+  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.0f/r6/V2.0F-visual-r6.zip",
+  "sha256": "dca6fb0bb809d56845135e0dcc53ffc6675b00cf48f18535b0ed42e1164ef5e0",
+  "size": 131899518,
   "mandatory": false,
   "notes": [
-    "①自动防御和自动救援进一步优化！成功触发率应该会有明显的提升0v0",
-    "②也加强了其他系统的稳定性，并修复了一些乱七八糟的bug"
+    "①紧急修复一个可能会导致播报失效的bug（千猫中会触发）",
+    "②修复了音波洗礼HUD有时会错误显示为灰色的BUG"
   ],
   "downloadUrls": [
     {
       "name": "阿里云镜像",
-      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1/r1/V2.1-visual-r1.zip"
+      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.0f/r6/V2.0F-visual-r6.zip"
     }
   ]
 }
