@@ -1,24 +1,23 @@
 {
   "app": "洛奇播报小助手",
   "channel": "nogi-v13-visual",
-  "version": "2.1-visual.2",
+  "version": "2.1-visual.3",
   "baseVersion": "2.1",
-  "visualRevision": 2,
-  "versionCode": 2010002,
-  "releaseName": "洛奇播报小助手 V2.1 Fix 1 qwq",
-  "publishedAt": "2026-12-08",
-  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1/r2/V2.1-visual-r2.zip",
-  "sha256": "f174bdcfba079fcba86e34192afabb315e2b8a9b4374fc02e7f90d9b2a606e72",
-  "size": 133151033,
+  "visualRevision": 3,
+  "versionCode": 2010003,
+  "releaseName": "洛奇播报小助手 V2.1 Fix 2",
+  "publishedAt": "2026-12-09",
+  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1/r3/V2.1-visual-r3.zip",
+  "sha256": "862ed6a0df01d1f02133448f9a8a9eb496b04274c268fe983afcb2cae12a42bb",
+  "size": 133215191,
   "mandatory": false,
   "notes": [
-    "①自动防御和自动救援进一步优化！成功触发率应该会有明显的提升0v0",
-    "②也加强了其他系统的稳定性，并修复了一些乱七八糟的bug"
+    "①适配今天的奥甘新版本"
   ],
   "downloadUrls": [
     {
       "name": "阿里云镜像",
-      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1/r2/V2.1-visual-r2.zip"
+      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1/r3/V2.1-visual-r3.zip"
     }
   ]
 }
