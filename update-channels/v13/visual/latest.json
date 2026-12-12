@@ -1,24 +1,25 @@
 {
   "app": "洛奇播报小助手",
   "channel": "nogi-v13-visual",
-  "version": "2.1b-visual.1",
+  "version": "2.1b-visual.2",
   "baseVersion": "2.1b",
-  "visualRevision": 1,
-  "versionCode": 2010201,
-  "releaseName": "洛奇播报小助手 V2.1b 恭喜瘤大帝登基版",
+  "visualRevision": 2,
+  "versionCode": 2010202,
+  "releaseName": "洛奇播报小助手 V2.1b 恭喜瘤大帝登基版 Fix 1",
   "publishedAt": "2026-12-12",
-  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1b/r1/V2.1b-visual-r1.zip",
-  "sha256": "9731c9ce7a133e128f22362591c6c2f7dee96e91ed025c6a6698e12ea542341a",
-  "size": 136803806,
+  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1b/r2/V2.1b-visual-r2.zip",
+  "sha256": "8f7cbeaad2333a20f220f4e17f717cff90149079f05b5d455c6ee6c97ca2fc52",
+  "size": 136803911,
   "mandatory": false,
   "notes": [
     "①增加瘤子奥甘水穿相关的状态追踪",
-    "②自动喝药现在仅限在战斗中生效，以免战斗外使用多尔卡转换误触发"
+    "②自动喝药现在仅限在战斗中生效，以免战斗外使用多尔卡转换误触发",
+    "③修复视觉悬浮窗启动报错问题"
   ],
   "downloadUrls": [
     {
       "name": "阿里云镜像",
-      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1b/r1/V2.1b-visual-r1.zip"
+      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1b/r2/V2.1b-visual-r2.zip"
     }
   ]
 }
