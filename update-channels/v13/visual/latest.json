@@ -1,25 +1,26 @@
 {
   "app": "洛奇播报小助手",
   "channel": "nogi-v13-visual",
-  "version": "2.1b-visual.2",
-  "baseVersion": "2.1b",
-  "visualRevision": 2,
-  "versionCode": 2010202,
-  "releaseName": "洛奇播报小助手 V2.1b 恭喜瘤大帝登基版 Fix 1",
-  "publishedAt": "2026-12-12",
-  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1b/r2/V2.1b-visual-r2.zip",
-  "sha256": "8f7cbeaad2333a20f220f4e17f717cff90149079f05b5d455c6ee6c97ca2fc52",
-  "size": 136803911,
+  "version": "2.1c-visual.1",
+  "baseVersion": "2.1c",
+  "visualRevision": 1,
+  "versionCode": 2010301,
+  "releaseName": "洛奇播报小助手 V2.1c 黑魔奥甘测试，有bug记得戳我！qwq版",
+  "publishedAt": "2026-12-15",
+  "downloadUrl": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1c/r1/V2.1c-visual-r1.zip",
+  "sha256": "dd0a08b3e92a5b706b57027bd810aa58518388a2126b9df916a9843de1388d64",
+  "size": 139398583,
   "mandatory": false,
   "notes": [
-    "①增加瘤子奥甘水穿相关的状态追踪",
-    "②自动喝药现在仅限在战斗中生效，以免战斗外使用多尔卡转换误触发",
-    "③修复视觉悬浮窗启动报错问题"
+    "①增加龙炎和暴风雪奥甘相关的提示（如果遇到bug请务必戳我啊啊啊我自己莓有黑魔号所以莓办法做很详尽的测试）",
+    "②开放全局HUD位置编辑功能（点击屏幕最左侧的小锁之后，即可拖动任意HUD元素，调整位置或者放大缩小）（如果调错了可以按复位按钮重置）",
+    "③修复一些小bug",
+    "④增强了底层稳定性"
   ],
   "downloadUrls": [
     {
       "name": "阿里云镜像",
-      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1b/r2/V2.1b-visual-r2.zip"
+      "url": "https://nogi-broadcaster-updates.oss-cn-hangzhou.aliyuncs.com/channels/v13/visual/releases/v2.1c/r1/V2.1c-visual-r1.zip"
     }
   ]
 }
